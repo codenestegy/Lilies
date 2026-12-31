@@ -1,0 +1,7 @@
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}.stage{position:sticky;top:80px;text-align:center}
+#preview svg{width:100%;max-height:55vh;background:var(--beige)}.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1.5rem}
+.chips button{border:1px solid var(--beige);padding:.4rem .7rem}.chips button[aria-pressed=true]{border-color:var(--wine);box-shadow:0 0 0 1px var(--wine)}
+.chips i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:6px;vertical-align:middle}
+#cardView{padding:1rem;margin:.5rem 0;font-size:1.3rem;overflow-wrap:anywhere}
+@media(max-width:860px){.builder{grid-template-columns:1fr}.stage{position:static}}
+#flowers{max-height:420px;overflow-y:auto;margin-bottom:1.5rem}#flowers svg{flex:none;width:56px;height:56px}

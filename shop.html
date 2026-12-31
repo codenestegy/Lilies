@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosaline | Flowers made with love</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<header id="nav" class="solid">
+ <a class="logo" href="index.html">Rosaline</a>
+ <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+ <nav id="menu"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="index.html#collections">Collections</a><a href="builder.html">Build your bouquet</a><a href="about.html">About us</a><a href="contact.html">Contact</a></nav>
+ <button id="cartBtn" aria-label="Open cart">Cart (<span id="count">0</span>)</button>
+</header>
+<main class="page"><section class="wrap"><h1>Shop</h1><div class="filters"><label>Flower<select id="fType"><option value="">All</option><option value="roses">Roses</option><option value="tulips">Tulips</option><option value="peonies">Peonies</option><option value="lilies">Lilies</option><option value="mixed">Mixed</option></select></label><label>Occasion<select id="fOcc"><option value="">All</option><option value="birthday">Birthday</option><option value="anniversary">Anniversary</option><option value="luxury">Luxury</option><option value="gifts">Chocolate & Gifts</option></select></label><label>Show<select id="fTag"><option value="">Everything</option><option value="best">Best sellers</option><option value="new">New arrivals</option></select></label><label>Price<select id="fSort"><option value="">Featured</option><option value="1">Low to high</option><option value="-1">High to low</option></select></label></div><div id="products" class="grid"></div></section></main><footer id="contact"><h2>Visit or write to us</h2>
+ <p><a data-wa="Hello">WhatsApp</a> <a id="phone">Phone</a> <a id="insta" target="_blank" rel="noopener">Instagram</a> <a id="fb" target="_blank" rel="noopener">Facebook</a></p>
+ <p id="address"></p><p id="hours"></p><a id="map" target="_blank" rel="noopener">Find us on Google Maps</a></footer>
+<dialog id="shop"><button class="close">Close</button><h3 id="shopTitle"></h3><div id="items"></div></dialog>
+<dialog id="cart"><button class="close">Close</button><h3>Your cart</h3><div id="lines"></div><p id="totals"></p><a class="btn" id="order" href="checkout.html">Checkout</a></dialog>
+<script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/shop.js"></script></body></html>

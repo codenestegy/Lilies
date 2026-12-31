@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosaline | Flowers made with love</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/builder.css"></head><body>
+<header id="nav" class="solid">
+ <a class="logo" href="index.html">Rosaline</a>
+ <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+ <nav id="menu"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="index.html#collections">Collections</a><a href="builder.html">Build your bouquet</a><a href="about.html">About us</a><a href="contact.html">Contact</a></nav>
+ <button id="cartBtn" aria-label="Open cart">Cart (<span id="count">0</span>)</button>
+</header>
+<main class="page"><section class="wrap builder"><div class="stage"><div id="preview"></div><div id="cardView"></div><p id="summary"></p><p id="price"></p><button class="btn" id="add">Add to cart</button><button id="reset">Reset design</button></div><div><h1>Build your bouquet</h1><h3>1. Flowers</h3><div id="flowers"></div><h3>2. Wrapping</h3><div id="wrapping" class="chips"></div><h3>3. Shape</h3><div id="shapes" class="chips"></div><h3>4. Ribbon</h3><div id="ribbons" class="chips"></div><div id="styles" class="chips"></div><h3>5. Greeting card</h3><div id="cards" class="chips"></div><label>Message<textarea id="msg" maxlength="140"></textarea></label><div id="fonts" class="chips"></div></div></section></main><footer id="contact"><h2>Visit or write to us</h2>
+ <p><a data-wa="Hello">WhatsApp</a> <a id="phone">Phone</a> <a id="insta" target="_blank" rel="noopener">Instagram</a> <a id="fb" target="_blank" rel="noopener">Facebook</a></p>
+ <p id="address"></p><p id="hours"></p><a id="map" target="_blank" rel="noopener">Find us on Google Maps</a></footer>
+<dialog id="shop"><button class="close">Close</button><h3 id="shopTitle"></h3><div id="items"></div></dialog>
+<dialog id="cart"><button class="close">Close</button><h3>Your cart</h3><div id="lines"></div><p id="totals"></p><a class="btn" id="order" href="checkout.html">Checkout</a></dialog>
+<script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/builder.js"></script></body></html>

@@ -1,0 +1,35 @@
+ملفات صور البوكيه (PNG بخلفية شفافة)
+
+assets/flowers/  (مربعة، الوردة في النص ومن غير ساق)
+red-rose.png
+white-rose.png
+pink-rose.png
+tulip.png
+sunflower.png
+babys-breath.png
+lily.png
+peony.png
+eucalyptus.png
+
+assets/wrapping/  (مقاس 800x920، طبقة ورا الورد وطبقة قدامه)
+classic-white-back.png
+classic-white-front.png
+soft-pink-back.png
+soft-pink-front.png
+beige-kraft-back.png
+beige-kraft-front.png
+burgundy-back.png
+burgundy-front.png
+pastel-blue-back.png
+pastel-blue-front.png
+floral-printed-back.png
+floral-printed-front.png
+luxury-transparent-back.png
+luxury-transparent-front.png
+
+assets/ribbons/  (مقاس 800x920، الشريط في مكانه تحت)
+satin-white.png
+dusty-pink.png
+burgundy.png
+champagne-gold.png
+sage-green.png
