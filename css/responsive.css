@@ -3,3 +3,24 @@
 nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:1rem 5vw;background:var(--ivory);color:var(--ink);visibility:hidden;opacity:0;transform:translateY(-10px);transition:.3s}
 nav.open{visibility:visible;opacity:1;transform:none}
 .split{grid-template-columns:1fr}}
+/* phones and small tablets */
+@media(max-width:860px){
+dialog{max-width:100%;height:100dvh;max-height:100dvh}fieldset{min-width:0}input[type=file]{max-width:100%}
+.page h1{font-size:2.4rem}.wrap{padding:3rem 5vw}.band{padding:3rem 5vw}
+.builder{display:flex;flex-direction:column;align-items:stretch;gap:0}.builder>div{min-width:0}.stage{display:contents}
+#preview{order:-1;position:sticky;top:62px;z-index:3;background:var(--beige)}
+#preview::after{content:attr(data-price);position:absolute;top:.4rem;right:.6rem;padding:0 .6rem;background:var(--wine);color:#fff;font-size:.9rem}
+#preview svg{display:block;max-height:34svh}
+.stage>:not(#preview){order:1;align-self:center}#cardView{align-self:stretch!important;text-align:center}
+.stage>#add{width:100%}
+.chips button,.row button{min-height:44px;min-width:44px}#flowers{max-height:45svh}
+}
+@media(max-width:600px){
+header{padding:.7rem 4vw}.logo{font-size:1.6rem}
+#grid,#products{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#grid h3,#products h3{font-size:1.15rem;line-height:1.2}#grid p,#products p{font-size:.85rem;line-height:1.5}
+.card .btn{width:100%;margin:.3rem 0 0;padding:.6rem .3rem;font-size:.9rem}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.hero .btn{display:block;width:min(280px,80vw);margin:.6rem auto}
+.gallery img{height:150px}footer a{display:inline-block;padding:.4rem 0}
+}

@@ -35,3 +35,4 @@ fieldset{border:1px solid var(--rose);padding:1rem}.filters{display:flex;flex-wr
 .card .photo{position:relative}.alt{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:swap 8s infinite}
 @keyframes swap{45%,90%{opacity:1}0%,35%,100%{opacity:0}}
 .gallery{display:flex;gap:.5rem;overflow-x:auto;clear:both}.gallery img{height:200px}.thumb{display:block;width:90px;height:110px;object-fit:cover}
+.logo{white-space:nowrap}

@@ -39,7 +39,7 @@ function render(){
  for(const k in O)window[k].innerHTML=O[k].map(([n,c,p],i)=>`<button data-k="${k}" data-i="${i}" aria-pressed="${S[k]===i}">${c.startsWith('#')?`<i style="background:${c};border:1px solid #ccc"></i>`:''}${n}${p?` +${p}`:''}</button>`).join('');
  cardView.hidden=!S.cards;cardView.style.background=O.cards[S.cards][1];cardView.style.fontFamily=O.fonts[S.fonts][0];cardView.textContent=S.msg||'Your message';
  summary.textContent=`${l.length} stems, ${O.wrapping[S.wrapping][0]} wrap, ${O.ribbons[S.ribbons][0]} ribbon, ${O.cards[S.cards][0]}${S.cards?' card':''}`;
- price.textContent=`Total: ${total()} EGP`;add.disabled=!l.length;add.textContent=DESIGNS[editId]?'Save changes':'Add to cart';
+ price.textContent=`Total: ${total()} EGP`;preview.dataset.price=`${total()} EGP`;add.disabled=!l.length;add.textContent=DESIGNS[editId]?'Save changes':'Add to cart';
 }
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.f){S.q[d.f]=Math.max(0,Math.min(30,(S.q[d.f]||0)+ +d.n));render()}if(d.k){S[d.k]=+d.i;render()}});

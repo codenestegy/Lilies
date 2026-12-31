@@ -10,7 +10,7 @@ document.addEventListener('click',e=>{
 cartBtn.onclick=()=>cart.showModal();
 const toggle=o=>{menu.classList.toggle('open',o);menuBtn.setAttribute('aria-expanded',o)};
 menuBtn.onclick=()=>toggle(!menu.classList.contains('open'));menu.onclick=()=>toggle(false);
-const onScroll=()=>$('#nav').classList.toggle('solid',scrollY>60);addEventListener('scroll',onScroll);onScroll();
+const onScroll=()=>$('#nav').classList.toggle('solid',scrollY>60||!$('.hero'));addEventListener('scroll',onScroll);onScroll();
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank'});
 $('#phone').href='tel:'+CONFIG.phone.replace(/\s/g,'');$('#phone').textContent=CONFIG.phone;
 insta.href=CONFIG.instagram;fb.href=CONFIG.facebook;map.href=CONFIG.map;address.textContent=CONFIG.address;hours.textContent=CONFIG.hours;
